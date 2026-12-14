@@ -34,7 +34,7 @@ products_data = [
     {
         'title':'Apple iPad 11 128GB Silver',
         'price':39999,
-        'image_url':'https://img.mvideo.ru/product-medias/photos/4253334/94ddcfa6-11d6-4e43-a5b2-893055a500c0.jpg?width=600&fmt=avif',
+        'image_url':'https://www.google.com/imgres?q=Apple%20iPad%2011%20128GB%20Silver&imgurl=https%3A%2F%2Fhi-stores.ru%2Fupload%2Fiblock%2Fdb6%2F5dxlel23zx0lltjbhpjeevckw9xbs67a.jpg&imgrefurl=https%3A%2F%2Fhi-stores.ru%2Fcatalog%2Fplanshety-apple%2Fipad%2Fipad-2025%2F152018%2F&docid=tttS34oHfaQSpM&tbnid=-2AY-VqF8x9LAM&vet=12ahUKEwjmksGO99KYAxUq0AIHHc-xGuEQnPAOegQIMRAA..i&w=1200&h=1200&hcb=2&ved=2ahUKEwjmksGO99KYAxUq0AIHHc-xGuEQnPAOegQIMRAA',
         'category':'Планшеты',
         'description':'Лёгкий и производительный планшет с 11-дюймовым дисплеем Liquid Retina, поддержкой Apple Pencil и клавиатуры. Идеален для учёбы и творчества.'
     },
