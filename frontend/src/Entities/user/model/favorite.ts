@@ -3,7 +3,7 @@ import {authorizedFetch} from "./authApi";
 import {API_BASE_URL} from "../../../Shared/api/config";
 
 export async function  addFavorite(product_id:number): Promise<Favorite> {
-    return authorizedFetch(`${API_BASE_URL}/api/favorites`, {method:'POST', body:JSON.stringify({product_id:product_id})})
+    return authorizedFetch(`${API_BASE_URL}/api/favorites/`, {method:'POST', body:JSON.stringify({product_id:product_id})})
 }
 
 export async function deleteFavorite(product_id:number): Promise<boolean> {
